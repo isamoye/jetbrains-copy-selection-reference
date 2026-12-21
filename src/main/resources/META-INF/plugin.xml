@@ -2,8 +2,15 @@
     <id>io.github.isamoye.copy-selection-reference</id>
     <name>Copy Selection Reference</name>
     <vendor>isamoye</vendor>
-    <description>Copies the absolute path and inclusive line range of an editor selection as @path#L12-18.</description>
+    <description>Copies an editor selection as @path#L12-18 using an absolute path or a path relative to the project root.</description>
     <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationConfigurable id="io.github.isamoye.copy-selection-reference.settings"
+                                 parentId="tools"
+                                 displayName="Copy Selection Reference"
+                                 instance="io.github.isamoye.copyreference.CopySelectionReferenceConfigurable"/>
+    </extensions>
 
     <actions>
         <action id="io.github.isamoye.CopySelectionReference"
